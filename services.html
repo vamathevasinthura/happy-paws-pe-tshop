@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Paws & Claws Pet Shop</title>
+    <style>
+        /* --- Simple, Consistent CSS --- */
+        :root {
+            --primary-color: #fca311;
+            --secondary-color: #14213d;
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Navigation Header */
+        header {
+            background-color: var(--secondary-color);
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary-color);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-header h1 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Services Layout */
+        .services-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-item {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-color);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .service-item h2 {
+            color: var(--secondary-color);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .service-item p {
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero-image { height: 250px; }
+            .page-header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Shared Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pets.html">Pets</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="page-header">
+            <h1>Our Services</h1>
+            <p>Professional care tailored to your pet's unique needs.</p>
+        </div>
+
+        <div class="services-container">
+            <!-- Main Services Image -->
+            <img src="images/service.jpg" alt="Our pet services in action" class="hero-image" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1200&q=80';">
+
+            <div class="services-grid">
+                <!-- Grooming -->
+                <div class="service-item">
+                    <span class="service-icon">✂️</span>
+                    <h2>Pet Grooming</h2>
+                    <p>Full-service washing, haircuts, and nail trimming to keep your pets looking and feeling their absolute best.</p>
+                </div>
+
+                <!-- Training -->
+                <div class="service-item">
+                    <span class="service-icon">🎾</span>
+                    <h2>Pet Training</h2>
+                    <p>Professional behavioral training for dogs of all ages, focusing on positive reinforcement and basic commands.</p>
+                </div>
+
+                <!-- Food Supply -->
+                <div class="service-item">
+                    <span class="service-icon">🦴</span>
+                    <h2>Pet Food Supply</h2>
+                    <p>A wide variety of premium, organic, and specialized diet food options for every type of pet in your home.</p>
+                </div>
+
+                <!-- Vet Care -->
+                <div class="service-item">
+                    <span class="service-icon">🏥</span>
+                    <h2>Veterinary Care</h2>
+                    <p>Routine wellness check-ups, vaccinations, and expert medical advice from our licensed on-site veterinarians.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer>
+        <p>&copy; 2026 Paws & Claws Pet Shop. All rights reserved.</p>
+        <p>123 Pet Lane, Happyville | (555) 123-4567</p>
+    </footer>
+
+</body>
+</html>

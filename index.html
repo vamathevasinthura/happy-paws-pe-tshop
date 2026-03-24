@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Paws Pet Shop</title>
+    <style>
+        /* Base styles with soft colors */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #faf8f5; /* Soft beige background */
+            color: #4a4a4a; /* Soft dark gray for text */
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #e2d5c4; /* Soft warm grayish-brown */
+            padding: 25px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            margin: 0 0 15px 0;
+            color: #5c4d3c;
+            font-size: 2.5em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5c4d3c;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #d48a60; /* Soft warm orange/peach on hover */
+        }
+
+        /* Main Content */
+        main {
+            flex: 1; /* Pushes footer to the bottom */
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #d48a60;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 40px;
+            color: #666;
+        }
+
+        /* Image Gallery */
+        .image-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            max-width: 320px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 15px; /* Soft rounded corners */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.03); /* Subtle zoom effect */
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background-color: #d48a60;
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 30px; /* Pill-shaped button */
+            font-size: 1.2em;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(212, 138, 96, 0.3);
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #bf7850;
+            transform: translateY(-2px); /* Slight lift on hover */
+        }
+
+        /* Footer */
+        footer {
+            background-color: #e2d5c4;
+            padding: 20px 0;
+            color: #5c4d3c;
+            font-size: 0.95em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Happy Paws Pet Shop</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="pets.html">Pets</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Welcome to Happy Paws Pet Shop</h2>
+        <p>Your friendly neighborhood pet shop! We are dedicated to bringing joy to your home by providing the healthiest, happiest pets, alongside premium food, toys, and expert grooming services. Whether you are looking for a loyal canine companion or a cuddly feline friend, your new best friend is waiting for you here.</p>
+        
+        <div class="image-gallery">
+            <!-- Using the requested file paths. Added an onerror fallback to display online placeholders if the local images are missing -->
+            <img src="images/pet1.jpg" alt="A cute dog looking happy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=400&q=80';">
+            <img src="images/pet2.jpg" alt="A fluffy cat resting" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=400&q=80';">
+        </div>
+
+        <a href="pets.html" class="btn">View Pets</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Happy Paws Pet Shop</p>
+    </footer>
+
+</body>
+</html>

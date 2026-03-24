@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Pets | Paws & Claws Pet Shop</title>
+    <style>
+        /* --- Simple, Consistent CSS --- */
+        :root {
+            --primary-color: #fca311;
+            --secondary-color: #14213d;
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Navigation Header */
+        header {
+            background-color: var(--secondary-color);
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary-color);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-header h1 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Pet Card Grid */
+        .pet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .pet-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pet-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pet-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        .pet-info {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pet-name {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            margin: 0 0 10px 0;
+        }
+
+        .pet-description {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .pet-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .pet-price {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .btn-adopt {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .btn-adopt:hover {
+            background-color: #2a3d66;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            nav ul { gap: 15px; }
+            .page-header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Shared Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pets.html" class="active">Pets</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="page-header">
+            <h1>Our Pets</h1>
+            <p>Meet our lovable residents waiting for a forever home.</p>
+        </div>
+
+        <div class="pet-grid">
+            <!-- Dog Card -->
+            <div class="pet-card">
+                <img src="images/dog.jpg" alt="Golden Retriever" class="pet-image" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80';">
+                <div class="pet-info">
+                    <h2 class="pet-name">Buddy</h2>
+                    <p class="pet-description">Buddy is a playful 2-year-old Golden Retriever who loves long walks and belly rubs. He's great with children!</p>
+                    <div class="pet-footer">
+                        <span class="pet-price">$450</span>
+                        <a href="#" class="btn-adopt">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cat Card -->
+            <div class="pet-card">
+                <img src="images/cat.jpg" alt="Siamese Cat" class="pet-image" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80';">
+                <div class="pet-info">
+                    <h2 class="pet-name">Luna</h2>
+                    <p class="pet-description">Luna is a sophisticated Siamese cat looking for a quiet home. She is very affectionate and litter-trained.</p>
+                    <div class="pet-footer">
+                        <span class="pet-price">$250</span>
+                        <a href="#" class="btn-adopt">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bird Card -->
+            <div class="pet-card">
+                <img src="images/bird.jpg" alt="Blue Parakeet" class="pet-image" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522858547137-f1dcec554f55?auto=format&fit=crop&w=600&q=80';">
+                <div class="pet-info">
+                    <h2 class="pet-name">Pip</h2>
+                    <p class="pet-description">Pip is a bright and talkative blue Parakeet. He's quite the singer and loves social interaction.</p>
+                    <div class="pet-footer">
+                        <span class="pet-price">$85</span>
+                        <a href="#" class="btn-adopt">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer>
+        <p>&copy; 2026 Paws & Claws Pet Shop. All rights reserved.</p>
+        <p>123 Pet Lane, Happyville | (555) 123-4567</p>
+    </footer>
+
+</body>
+</html>

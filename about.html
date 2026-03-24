@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Paws & Claws Pet Shop</title>
+    <style>
+        /* --- Simple, Consistent CSS --- */
+        :root {
+            --primary-color: #fca311;
+            --secondary-color: #14213d;
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Navigation Header */
+        header {
+            background-color: var(--secondary-color);
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary-color);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-header h1 {
+            color: var(--secondary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .page-header p {
+            color: #666;
+            font-size: 1.2rem;
+        }
+
+        /* Story Section */
+        .story-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .story-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .story-content h2 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-top: 0;
+        }
+
+        .story-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .story-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        /* Owner Section (Reversed Layout) */
+        .owner-section {
+            display: flex;
+            flex-wrap: wrap-reverse;
+            align-items: center;
+            gap: 40px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .story-section, .owner-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .owner-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="pets.html">Pets</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="page-header">
+            <h1>About Us</h1>
+            <p>Your neighborhood's favorite destination for happy, healthy pets.</p>
+        </div>
+
+        <!-- The Shop Story -->
+        <section class="story-section">
+            <div class="story-image">
+                <!-- Using Unsplash fallback image in case local image is missing -->
+                <img src="images/shop.jpg" alt="Our Pet Shop Storefront" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80';">
+            </div>
+            <div class="story-content">
+                <h2>Our Story</h2>
+                <p>Welcome to Paws & Claws Pet Shop! We opened our doors in 2012 with a simple mission: to provide a warm, welcoming space where pet parents can find everything they need for their furry, feathered, or scaly family members.</p>
+                <p>What started as a small neighborhood corner store has grown into a vibrant community hub. We carefully curate our selection of food, toys, and accessories to ensure your pets get only the highest quality products. At Paws & Claws, we don't just sell pet supplies; we share in the joy that pets bring to our lives every single day.</p>
+            </div>
+        </section>
+
+        <!-- The Owner/Team -->
+        <section class="owner-section">
+            <div class="story-content">
+                <h2>Meet the Owner</h2>
+                <p>Our founder, Sarah Jenkins, has had a lifelong passion for animals. Growing up surrounded by rescue dogs and cats, she knew early on that her calling was to help animals live their best lives.</p>
+                <p>"Animals give us unconditional love, and my goal is to give a little bit of that back to them," says Sarah. With over 15 years of experience in animal care and nutrition, she and her dedicated team are always ready to offer expert advice, a friendly smile, and maybe a few extra treats for your four-legged friends.</p>
+            </div>
+            <div class="story-image">
+                <!-- Using Unsplash fallback image in case local image is missing -->
+                <img src="images/team.jpg" alt="Sarah Jenkins with a dog" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=80';">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Paws & Claws Pet Shop. All rights reserved.</p>
+        <p>123 Pet Lane, Happyville | (555) 123-4567</p>
+    </footer>
+
+</body>
+</html>
